@@ -1,0 +1,97 @@
+
+
+}
+
+
+header {
+text-align: center;
+padding: 2rem;
+background: linear-gradient(135deg, #2563eb, #1e40af);
+color: white;
+}
+
+
+.toggle-btn {
+margin-top: 1rem;
+padding: 0.5rem 1.2rem;
+border-radius: 20px;
+border: none;
+cursor: pointer;
+}
+
+
+nav {
+display: flex;
+justify-content: center;
+gap: 1rem;
+margin: 2rem 0;
+}
+
+
+nav button {
+padding: 0.6rem 1.5rem;
+border-radius: 25px;
+border: 1px solid var(--primary);
+background: transparent;
+cursor: pointer;
+}
+
+
+nav button.active {
+background: var(--primary);
+color: white;
+}
+
+
+section {
+max-width: 900px;
+margin: auto;
+padding: 1.5rem;
+display: none;
+}
+
+
+section.active {
+display: block;
+}
+
+
+.card {
+background: white;
+padding: 1.2rem;
+border-radius: 12px;
+box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+
+body.dark .card {
+background: #020617;
+}
+
+
+.skill {
+margin-bottom: 1rem;
+}
+
+
+.progress {
+background: #e5e7eb;
+height: 8px;
+border-radius: 10px;
+overflow: hidden;
+}
+
+
+.progress div {
+height: 100%;
+background: var(--primary);
+width: 0;
+transition: width 1s;
+}
+
+
+footer {
+text-align: center;
+padding: 1.5rem;
+color: var(--gray);
+}

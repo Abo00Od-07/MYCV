@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../../../My-Projects/Html-Css-Js(Web)/CSS"
+		},
+		{
+			"path": "../../../My-Projects/Html-Css-Js(Web)/HTML"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "HTML"
+	}
+}
